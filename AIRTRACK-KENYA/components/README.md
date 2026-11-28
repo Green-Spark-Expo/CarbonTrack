@@ -1,0 +1,1 @@
+Shared UI (sidebar, header, footer, notification panel) is rendered by `js/navigation.js` so it also works when opened from disk (file://), where HTML fragments cannot be fetched. Edit the shell there.

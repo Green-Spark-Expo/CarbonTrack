@@ -1,0 +1,2 @@
+# MySQL design (planned)
+Tables: sensors(sensor_id PK, sensor_name, latitude, longitude, location, status, last_seen); readings(reading_id PK, sensor_id FK, pm25, pm10, temperature, humidity, timestamp, data_source, index on sensor_id+timestamp); alerts(alert_id PK, sensor_id FK, alert_type, severity, description, timestamp, status); facilities(...); community_reports(report_id PK, category, description, latitude, longitude, timestamp, status).

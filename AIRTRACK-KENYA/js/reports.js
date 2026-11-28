@@ -1,0 +1,14 @@
+/* Reports and Analytics page with CSV export and print. */
+ATK.pages.reports=async main=>{
+ const D=ATK.data,F=ATK.fmt;let h=24,rows=[];
+ main.innerHTML=`<div class="toolbar no-print"><div class="seg" id="pr">${[['Daily',24],['Weekly',168],['Monthly',720]].map(([n,v])=>`<button data-h="${v}" class="${v===24?'on':''}">${n}</button>`).join('')}</div><button class="btn ghost" id="csv">Export CSV</button><button class="btn" id="pt">Print report</button></div><div id="out"></div>`;
+ const draw=()=>{const st=D.sensors().map(s=>{const r=D.series(s.sensor_id,h),av=k=>r.length?r.reduce((a,x)=>a+x[k],0)/r.length:null;return{s,n:r.length,a25:av('pm25'),m25:r.length?Math.max(...r.map(x=>x.pm25)):null,a10:av('pm10'),ex:r.filter(x=>x.pm25>ATK.settings.get().pm25).length}}),mx=Math.max(...st.map(x=>x.n),1),al=ATK.alerts.all(),ty={};al.forEach(a=>ty[a.alert_type]=(ty[a.alert_type]||0)+1);
+  rows=[['Station','Name','Readings','Mean PM2.5','Max PM2.5','Mean PM10','Readings above PM2.5 threshold','Data completeness %'],...st.map(x=>[x.s.sensor_id,x.s.sensor_name,x.n,F.num(x.a25),F.num(x.m25),F.num(x.a10),x.ex,Math.round(100*x.n/mx)])];
+  out.innerHTML=`<div class="dash"><section class="card c6"><h2 class="card-h">Mean PM2.5 by station</h2><div class="chart sm"><canvas id="b1"></canvas></div></section><section class="card c6"><h2 class="card-h">Alerts by category</h2><div class="chart sm"><canvas id="b2"></canvas></div></section>
+  <section class="card c12"><h2 class="card-h">Station comparison and operational performance</h2><div class="table-wrap"><table class="table"><thead><tr>${rows[0].map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${rows.slice(1).map(r=>`<tr>${r.map(c=>`<td>${F.esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted" style="margin-top:10px">Completeness compares each station with the most complete station in the period. Demonstration data, not an official assessment.</p></section>
+  <section class="card c12"><h2 class="card-h">Alert statistics</h2><p>${al.length} alerts in total: ${al.filter(a=>a.status==='open').length} open, ${al.filter(a=>a.status==='reviewed').length} reviewed.</p></section></div>`;
+  ATK.charts.draw('b1',st.map(x=>x.s.sensor_id),[{label:'Mean PM2.5 (µg/m³)',data:st.map(x=>x.a25?+x.a25.toFixed(1):0),color:'--primary'}],{type:'bar',unit:'µg/m³'});
+  ATK.charts.draw('b2',Object.keys(ty),[{label:'Alerts',data:Object.values(ty),color:'--leaf'}],{type:'bar'})};
+ pr.onclick=e=>{const b=e.target.closest('button');if(!b)return;h=+b.dataset.h;document.querySelectorAll('#pr button').forEach(x=>x.classList.toggle('on',x===b));draw()};
+ csv.onclick=()=>{const t=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(',')).join('\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='airtrack-demo-report.csv';a.click();ATK.toast('CSV exported')};
+ pt.onclick=()=>window.print();draw()};
