@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="AIRTRACK - Real-time air quality monitoring across Kenya using IoT, GIS and AI.">
+<title>Create account | AIRTRACK</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="js/core/theme.js"></script>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="signup" data-root="">
+<div class="site">
+<div id="site-nav"></div>
+<main class="auth"><div class="auth-in wide">
+  <a class="logo lg" href="index.html"><span class="logo-mark"><i data-ic="leaf" data-size="20"></i></span><span class="logo-name">AIRTRACK</span></a>
+  <div class="auth-card">
+    <h1>Create your account</h1>
+    <p class="sub">Join the national air quality monitoring community.</p>
+    <div class="msg err" id="msg" role="alert" hidden></div>
+    <form class="form" id="form" novalidate>
+      <div><label class="lbl" for="name">Full name</label><div class="field-box"><i data-ic="user" data-size="16"></i><input id="name" autocomplete="name" placeholder="Jane Wanjiru"></div></div>
+      <div><label class="lbl" for="email">Email</label><div class="field-box"><i data-ic="mail" data-size="16"></i><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div></div>
+      <div><label class="lbl" for="password">Password</label><div class="field-box"><i data-ic="lock" data-size="16"></i><input id="password" type="password" autocomplete="new-password" placeholder="At least 6 characters"></div></div>
+      <div><label class="lbl" for="county">County</label><div class="field-box"><i data-ic="pin" data-size="16"></i><select id="county"><option>Nairobi</option><option>Mombasa</option><option>Kisumu</option><option>Nakuru</option><option>Uasin Gishu</option><option>Kiambu</option><option>Nyeri</option><option>Machakos</option><option>Kakamega</option><option>Garissa</option><option>Kisii</option><option>Other</option></select></div></div>
+      <div><span class="lbl" style="margin-bottom:8px">I am a...</span><div class="role-grid"><button type="button" class="role-opt on" data-role="community" aria-pressed="true"><b>Community Member</b><span>Follow local air quality &amp; report pollution</span></button><button type="button" class="role-opt" data-role="researcher" aria-pressed="false"><b>Environmental Researcher</b><span>Analyse trends &amp; export data</span></button><button type="button" class="role-opt" data-role="operator" aria-pressed="false"><b>Station Operator</b><span>Manage sensor stations</span></button></div>
+      <p class="note-s">Everyone starts as a community member. Researcher and Station Operator access is confirmed by an administrator.</p></div>
+      <button class="btn-solid btn-block" id="submit" type="submit"><i data-ic="userplus" data-size="16"></i> Create account</button>
+    </form>
+    <div class="or">or</div>
+    <button class="btn-line btn-block" id="google" type="button" style="color:var(--text-2)"><svg width="16" height="16" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5h-1.9V20.4H24v7.2h11.3c-1.6 4.5-5.9 7.7-11.3 7.7-6.9 0-12.5-5.600-12.5-12.5S17.1 10.3 24 10.3c3.200 0 6.100 1.200 8.300 3.200l5.400-5.400C34.600 4.900 29.600 3 24 3 12.400 3 3 12.400 3 24s9.400 21 21 21 21-9.400 21-21c0-1.400-.1-2.700-.4-3.500z"/><path fill="#FF3D00" d="M6.300 14.700l6 4.400C14 15.100 18.600 12.300 24 12.300c3.200 0 6.100 1.200 8.300 3.200l5.400-5.400C34.600 6.9 29.600 5 24 5c-7.400 0-13.8 4.200-17.1 10.3z"/><path fill="#4CAF50" d="M24 45c5.500 0 10.4-1.900 14.3-5.100l-6.600-5.600c-2 1.500-4.700 2.500-7.7 2.500-5.300 0-9.800-3.400-11.4-8.100l-6.400 4.900C9.900 40.600 16.400 45 24 45z"/><path fill="#1976D2" d="M43.600 20.500H24v7.200h11.300c-.8 2.300-2.300 4.300-4.300 5.700l6.600 5.600c-.4.300 7.3-5.300 7.3-15.5 0-1.400-.1-2.700-.4-3.500z"/></svg> Continue with Google</button>
+    <p class="alt">Already have an account? <a href="login.html">Sign in</a></p>
+  </div>
+</div></main>
+<div id="site-foot" hidden></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.99.1/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/core/icons.js"></script>
+<script src="js/core/supabase.js"></script>
+<script src="js/site/chrome.js"></script>
+<script src="js/site/auth.js"></script>
+</body>
+</html>
