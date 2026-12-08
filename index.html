@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="AIRTRACK - Real-time air quality monitoring across Kenya using IoT, GIS and AI."
+    />
+    <title>AIRTRACK | Real-time Air Quality Intelligence</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/core/theme.js"></script>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body data-page="landing" data-root="">
+    <div class="site">
+      <div id="site-nav"></div>
+      <main class="site-main" style="background: var(--page)">
+        <section class="hero" aria-labelledby="hero-title">
+          <img
+            class="hero-img"
+            src="assets/images/hero-nairobi.jpg"
+            alt=""
+            width="1600"
+            height="900"
+          />
+          <div class="hero-shade"></div>
+          <div class="container hero-in">
+            <div class="hero-copy">
+              <span class="hero-badge"
+                ><i data-ic="leaf" data-size="14"></i> IoT &middot; GIS &middot;
+                AI FOR CLEAN AIR</span
+              >
+              <h1 id="hero-title">
+                Real-time air quality
+                <span class="grad-text">intelligence for Kenya</span>
+              </h1>
+              <p class="lead">
+                AIRTRACK connects low-cost IoT sensor networks, geographic
+                visualisation and AI to deliver trusted, hyper-local air quality
+                information &mdash; helping communities, researchers and
+                decision-makers act on pollution before it harms health.
+              </p>
+              <div class="hero-cta">
+                <a class="hero-btn primary" href="signup.html"
+                  >Get Started Free <i data-ic="arrow" data-size="16"></i
+                ></a>
+                <a class="hero-btn secondary" href="login.html"
+                  >Sign in to Dashboard</a
+                >
+              </div>
+              <p class="hero-note">
+                Demo logins available on the sign-in page for every role
+                &middot; no credit card required
+              </p>
+            </div>
+          </div>
+          <svg
+            class="wave"
+            viewBox="0 0 1440 60"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M0,32L80,37.3C160,43,320,53,480,53.3C640,53,800,43,960,37.3C1120,32,1280,32,1360,32L1440,32L1440,60L0,60Z"
+            />
+          </svg>
+        </section>
+
+        <section class="container stats" aria-label="Platform at a glance">
+          <div class="stats-in">
+            <div>
+              <p class="stat-n">12+</p>
+              <p class="stat-l">Monitoring Stations</p>
+            </div>
+            <div>
+              <p class="stat-n">24/7</p>
+              <p class="stat-l">Live Telemetry</p>
+            </div>
+            <div>
+              <p class="stat-n">4</p>
+              <p class="stat-l">User Roles</p>
+            </div>
+            <div>
+              <p class="stat-n">47</p>
+              <p class="stat-l">Counties Covered</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="container section" id="features">
+          <div class="section-head">
+            <h2>Everything you need to understand Kenya's air</h2>
+            <p>
+              From sensor to screen &mdash; a complete environmental monitoring
+              pipeline built for transparency and action.
+            </p>
+          </div>
+          <div class="grid c3">
+            <article class="feature">
+              <div class="feature-ic">
+                <i data-ic="radio" data-size="22"></i>
+              </div>
+              <h3>Connect a sensor in minutes</h3>
+              <p>
+                Create a device key, paste the ready-made ESP32 code, and watch
+                PM2.5, PM10, temperature and humidity arrive live. No server to
+                set up.
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature-ic">
+                <i data-ic="pins" data-size="22"></i>
+              </div>
+              <h3>Pollution zones and buffers</h3>
+              <p>
+                Geolocate a polluted place, draw a buffer around it, and see
+                which stations, schools and homes fall inside.
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature-ic"><i data-ic="bot" data-size="22"></i></div>
+              <h3>AIRTRACK AI Assistant</h3>
+              <p>
+                A conversational assistant that explains readings, flags
+                hotspots, interprets trends, and recommends ways to reduce
+                exposure.
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature-ic">
+                <i data-ic="users" data-size="22"></i>
+              </div>
+              <h3>Community Reporting</h3>
+              <p>
+                Citizens report smoke, dust, burning waste and industrial
+                emissions with photos and precise geolocation.
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature-ic">
+                <i data-ic="bell" data-size="22"></i>
+              </div>
+              <h3>Automated Alerts</h3>
+              <p>
+                Configurable thresholds trigger instant in-app notifications
+                when pollution levels become unsafe.
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature-ic">
+                <i data-ic="shield" data-size="22"></i>
+              </div>
+              <h3>Live GIS map</h3>
+              <p>
+                Every station, facility and citizen report on one OpenStreetMap
+                view, with layers you can switch on and off.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="pipe" id="how">
+          <div class="container">
+            <div class="pipe-grid">
+              <div>
+                <span class="eyebrow">How it works</span>
+                <h2>From the field to your fingertips</h2>
+                <p class="lead">
+                  Physical sensors deployed across Kenyan towns and cities feed
+                  a validated, geospatial data pipeline &mdash; surfaced
+                  instantly through live dashboards, maps and an AI assistant.
+                </p>
+                <div class="steps">
+                  <div class="step">
+                    <div class="step-ic">
+                      <i data-ic="cpu" data-size="18"></i>
+                    </div>
+                    <div>
+                      <b>1. ESP32 + PMS5003 + DHT22</b
+                      ><span
+                        >Field sensors capture particulate matter, temperature
+                        &amp; humidity.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="step">
+                    <div class="step-ic">
+                      <i data-ic="wifi" data-size="18"></i>
+                    </div>
+                    <div>
+                      <b>2. Wi-Fi / HTTPS Transmission</b
+                      ><span
+                        >Readings are pushed securely to the Supabase
+                        backend.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="step">
+                    <div class="step-ic">
+                      <i data-ic="database" data-size="18"></i>
+                    </div>
+                    <div>
+                      <b>3. Supabase PostgreSQL</b
+                      ><span
+                        >Validated data stored with station coordinates and
+                        row-level security.</span
+                      >
+                    </div>
+                  </div>
+                  <div class="step">
+                    <div class="step-ic">
+                      <i data-ic="satellite" data-size="18"></i>
+                    </div>
+                    <div>
+                      <b>4. Live Dashboard + AI Layer</b
+                      ><span
+                        >Dashboards refresh automatically; AI powers alerts
+                        &amp; insights.</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="pipe-fig">
+                <img
+                  src="assets/images/sensor-device.jpg"
+                  alt="AIRTRACK sensor hardware"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                />
+                <div class="live-card">
+                  <div class="live-ic">
+                    <i data-ic="wind" data-size="18"></i>
+                  </div>
+                  <div>
+                    <small>Live PM2.5 (network average)</small
+                    ><strong id="livePm">--</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="container section" id="roles">
+          <div class="section-head">
+            <h2>Built for every stakeholder</h2>
+            <p>
+              Personalised dashboards and permissions, tailored to how you use
+              environmental data.
+            </p>
+          </div>
+          <div class="grid c4">
+            <article class="role">
+              <div class="role-top g-emerald">
+                <h3>Administrators</h3>
+                <p>
+                  Manage users, stations, reports and platform-wide analytics.
+                </p>
+              </div>
+              <div class="role-foot">
+                <a href="signup.html"
+                  >Join as this role <i data-ic="arrow" data-size="14"></i
+                ></a>
+              </div>
+            </article>
+            <article class="role">
+              <div class="role-top g-sky">
+                <h3>Environmental Researchers</h3>
+                <p>
+                  Dive into historical trends, export CSV reports, study
+                  pollution patterns.
+                </p>
+              </div>
+              <div class="role-foot">
+                <a href="signup.html"
+                  >Join as this role <i data-ic="arrow" data-size="14"></i
+                ></a>
+              </div>
+            </article>
+            <article class="role">
+              <div class="role-top g-amber">
+                <h3>Station Operators</h3>
+                <p>
+                  Monitor assigned stations, sensor health, and connectivity
+                  status.
+                </p>
+              </div>
+              <div class="role-foot">
+                <a href="signup.html"
+                  >Join as this role <i data-ic="arrow" data-size="14"></i
+                ></a>
+              </div>
+            </article>
+            <article class="role">
+              <div class="role-top g-violet">
+                <h3>Community Members</h3>
+                <p>
+                  Check local air quality, get alerts, and report pollution
+                  incidents nearby.
+                </p>
+              </div>
+              <div class="role-foot">
+                <a href="signup.html"
+                  >Join as this role <i data-ic="arrow" data-size="14"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="cta">
+          <img
+            src="assets/images/community-kenya.jpg"
+            alt=""
+            width="1600"
+            height="900"
+            loading="lazy"
+          />
+          <div class="cta-in">
+            <h2>Clean air is a community effort</h2>
+            <p>
+              Report smoke, dust and industrial emissions in your neighbourhood.
+              Every report helps researchers and authorities identify and
+              address pollution hotspots faster.
+            </p>
+            <div class="tags">
+              <span><i data-ic="check" data-size="14"></i> Smoke</span
+              ><span><i data-ic="check" data-size="14"></i> Dust</span
+              ><span><i data-ic="check" data-size="14"></i> Burning Waste</span
+              ><span
+                ><i data-ic="check" data-size="14"></i> Industrial
+                Emissions</span
+              >
+            </div>
+            <a class="hero-btn" href="signup.html"
+              >Join AIRTRACK <i data-ic="arrow" data-size="16"></i
+            ></a>
+          </div>
+        </section>
+
+        <section class="container section">
+          <div class="ai-card">
+            <div class="ai-ic"><i data-ic="bot" data-size="36"></i></div>
+            <div style="flex: 1">
+              <h3>Meet AIRTRACK AI</h3>
+              <p>
+                Ask it anything: "What's the air quality in Nakuru?", "Where are
+                today's pollution hotspots?", or "How do I protect my kids from
+                PM2.5?" &mdash; it reasons over live sensor data to give you
+                grounded answers.
+              </p>
+            </div>
+            <a class="hero-btn" href="signup.html"
+              >Try the assistant <i data-ic="arrow" data-size="16"></i
+            ></a>
+          </div>
+        </section>
+      </main>
+      <div id="site-foot"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.99.1/dist/umd/supabase.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/core/icons.js"></script>
+    <script src="js/core/supabase.js"></script>
+    <script src="js/site/chrome.js"></script>
+    <script src="js/site/landing.js"></script>
+  </body>
+</html>
+<script src="https://cdn.jotfor.ms/agent/embedjs/019b048e1f3076e1949f1e4363f78fd05b54/embed.js"></script>
